@@ -7,4 +7,4 @@
 * **heroku config:set FOO=BAR** - Sets the env var FOO to BAR
 * **heroku config:get FOO** - Gets the env var FOO
 * **heroku logs --tail** - Tail the herokp app logs
-* **heroku run <COMMAND>** - Run a one-off command on the server
+* **heroku run `<COMMAND>`** - Run a one-off command on the server
