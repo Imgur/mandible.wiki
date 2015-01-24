@@ -1,3 +1,7 @@
+##First install the Heroku toolbelt##
+`wget -qO- https://toolbelt.heroku.com/install.sh | sh`
+
+##Commands to know##
 * **heroku login** - Login to your heroku account
 * **heroku restart** - Restarts the heroku app. Useful after a crash.
 * **heroku config:set FOO=BAR** - Sets the env var FOO to BAR
